@@ -1,0 +1,232 @@
+@import url("/css/style.css");
+
+/* heading responsive */
+@media (max-width: 767px) {
+  .heading {
+    padding-top: var(--main-padding-top);
+    padding-bottom: var(--main-padding-top);
+  }
+}
+/* start header responsive */
+
+@media (max-width: 767px) {
+  header .container {
+    position: relative;
+    align-items: start;
+  }
+
+  header ul {
+    width: 100%;
+    background-color: var(--inside-text-color);
+    position: relative;
+    top: 68px;
+    right: 38px;
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px 15px;
+    border-radius: var(--border--radius);
+    -webkit-border-radius: var(--border--radius);
+    -moz-border-radius: var(--border--radius);
+    -ms-border-radius: var(--border--radius);
+    -o-border-radius: var(--border--radius);
+    z-index: 100;
+    display: none;
+  }
+  header ul .active {
+    background-color: var(--inside-text-color);
+    padding: 0;
+    border-radius: 0;
+    -webkit-border-radius: 0;
+    -moz-border-radius: 0;
+    -ms-border-radius: 0;
+    -o-border-radius: 0;
+  }
+  header ul .active a {
+    color: var(--white-color);
+  }
+  header ul li a:hover {
+    color: var(--main-color);
+  }
+  header ul .active:hover {
+    background-color: transparent;
+  }
+
+  header .show {
+    color: var(--white-color);
+    display: inline;
+    position: absolute;
+    right: 20px;
+    transition: 0.3s;
+    -webkit-transition: 0.3s;
+    -moz-transition: 0.3s;
+    -ms-transition: 0.3s;
+    -o-transition: 0.3s;
+    top: 43px;
+    font-size: 28px;
+  }
+
+  header .show:hover {
+    color: var(--main-color);
+    right: 80px;
+  }
+}
+
+/* start landing responsive */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .landing .container {
+    display: flex;
+    flex-direction: column;
+  }
+  .landing .image {
+    top: 120px;
+    right: 37%;
+    width: 250px;
+    height: 250px;
+  }
+
+  .landing .container img {
+    width: 80%;
+    margin-left: 25px;
+  }
+
+  .landing .details {
+    position: relative;
+    text-align: center;
+    top: 235px;
+  }
+
+  .landing .details p {
+    width: 100%;
+  }
+
+  .landing .btns {
+    position: relative;
+    top: 235px;
+    justify-content: center;
+  }
+  .landing .btns a {
+    width: 100%;
+    text-align: center;
+  }
+  .landing .btns .view {
+    padding: 15px;
+  }
+  .landing .btns .contact {
+    padding: 15px;
+  }
+
+  .landing .icons {
+    position: relative;
+    top: 235px;
+    justify-content: center;
+    padding-bottom: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .landing .container {
+    display: flex;
+    flex-direction: column;
+  }
+  .landing .image {
+    top: 120px;
+    right: 18%;
+    width: 250px;
+    height: 250px;
+  }
+
+  .landing .container img {
+    width: 80%;
+    margin-left: 25px;
+  }
+
+  .landing .details {
+    position: relative;
+    text-align: center;
+    top: 235px;
+  }
+
+  .landing .details p {
+    width: 100%;
+  }
+
+  .landing .btns {
+    position: relative;
+    top: 235px;
+    justify-content: center;
+  }
+  .landing .btns a {
+    width: 100%;
+    text-align: center;
+  }
+  .landing .btns .view {
+    padding: 15px;
+  }
+  .landing .btns .contact {
+    padding: 15px;
+  }
+
+  .landing .icons {
+    position: relative;
+    top: 235px;
+    justify-content: center;
+
+    padding-bottom: 20px;
+  }
+}
+
+/* start about responsive */
+@media (max-width: 767px) {
+  .about .skills {
+    /* ed */
+    flex-direction: column;
+    gap: 20px;
+  }
+  .about .skill {
+    /* ed */
+    width: 90%;
+  }
+}
+/* start get in touch */
+
+@media (max-width: 767px) {
+  .contact .container {
+    flex-direction: column;
+  }
+
+  .methods h4 {
+    text-align: center;
+  }
+
+  .contact .container .message {
+    width: 100%;
+    margin: auto;
+    margin-top: 20px;
+  }
+
+  .message input {
+    font-size: 15px;
+  }
+  .message textarea {
+    font-size: 15px;
+  }
+}
+
+/* start footer responsive */
+@media (max-width: 767px) {
+  footer .link a:hover p {
+    color: var(--main-color);
+  }
+  footer .container .links {
+    flex-direction: column;
+  }
+  footer .container .links .quick-links {
+    flex-direction: column;
+  }
+  footer .quick-links .summry {
+    width: 100%;
+  }
+  footer .container .rights {
+    text-align: center;
+  }
+}
